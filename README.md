@@ -9,3 +9,5 @@
 **Core Stack:** Python · Linux · Docker · LLMs · MCP · AI Agents · FastAPI · GPU Inference · ROS2
 
 *Your hardware. Your models. Your rules.*
+
+*Join me. Let's compile a better world.*
